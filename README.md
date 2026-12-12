@@ -1,4 +1,4 @@
-# LaptopFinder - The Only Laptop Guide Freshers Actually Need
+# LaptopFinder - The Laptop Guide Freshers Actually Need
 
 A simple, honest laptop buying guide for Indian college freshers who have no idea what RAM, SSD, or RTX means.
 
